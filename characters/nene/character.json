@@ -84,7 +84,7 @@
 	"vocals_file": "",
 	"no_antialiasing": false,
 	"image": "characters/Nene_withAbot",
-	"position": [-133, -10],
+	"position": [0, 0],
 	"healthicon": "face",
 	"flip_x": false,
 	"healthbar_colors": [161, 161, 161],
