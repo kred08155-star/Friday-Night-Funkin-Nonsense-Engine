@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="neneakaka.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Nene Idle0000" x="1632" y="2688" width="814" height="666" frameX="0" frameY="-4" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0001" x="0" y="2688" width="816" height="667" frameX="2" frameY="-4" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0002" x="816" y="2688" width="816" height="667" frameX="2" frameY="-4" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0003" x="3256" y="2006" width="814" height="666" frameX="0" frameY="-4" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0004" x="3256" y="670" width="814" height="668" frameX="0" frameY="-2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0005" x="3256" y="1338" width="814" height="668" frameX="0" frameY="-2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0006" x="3256" y="0" width="814" height="670" frameX="0" frameY="0" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0007" x="2442" y="672" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0008" x="814" y="2016" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0009" x="2442" y="1344" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0010" x="814" y="672" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0011" x="2442" y="0" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0012" x="814" y="1344" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0013" x="0" y="1344" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0014" x="1628" y="672" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0015" x="4070" y="1967" width="814" height="655" frameX="0" frameY="-15" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0016" x="4070" y="1312" width="814" height="655" frameX="0" frameY="-15" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0017" x="0" y="3355" width="816" height="655" frameX="2" frameY="-16" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0018" x="816" y="3355" width="816" height="655" frameX="2" frameY="-16" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0019" x="4070" y="0" width="814" height="656" frameX="0" frameY="-14" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0020" x="4070" y="656" width="814" height="656" frameX="0" frameY="-14" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0021" x="2446" y="2688" width="814" height="659" frameX="0" frameY="-11" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0022" x="0" y="672" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0023" x="1628" y="2016" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0024" x="814" y="0" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0025" x="0" y="0" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0026" x="1628" y="1344" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0027" x="0" y="2016" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0028" x="1628" y="0" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0029" x="2442" y="2016" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0030" x="1632" y="2688" width="814" height="666" frameX="0" frameY="-4" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0031" x="0" y="2688" width="816" height="667" frameX="2" frameY="-4" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0032" x="816" y="2688" width="816" height="667" frameX="2" frameY="-4" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0033" x="3256" y="2006" width="814" height="666" frameX="0" frameY="-4" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0034" x="3256" y="670" width="814" height="668" frameX="0" frameY="-2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0035" x="3256" y="1338" width="814" height="668" frameX="0" frameY="-2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0036" x="3256" y="0" width="814" height="670" frameX="0" frameY="0" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0037" x="2442" y="672" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0038" x="814" y="2016" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0039" x="2442" y="1344" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0040" x="814" y="672" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0041" x="2442" y="0" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0042" x="814" y="1344" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0043" x="0" y="1344" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0044" x="1628" y="672" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0045" x="4070" y="1967" width="814" height="655" frameX="0" frameY="-15" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0046" x="4070" y="1312" width="814" height="655" frameX="0" frameY="-15" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0047" x="0" y="3355" width="816" height="655" frameX="2" frameY="-16" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0048" x="816" y="3355" width="816" height="655" frameX="2" frameY="-16" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0049" x="4070" y="0" width="814" height="656" frameX="0" frameY="-14" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0050" x="4070" y="656" width="814" height="656" frameX="0" frameY="-14" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0051" x="2446" y="2688" width="814" height="659" frameX="0" frameY="-11" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0052" x="0" y="672" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0053" x="1628" y="2016" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0054" x="814" y="0" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0055" x="0" y="0" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0056" x="1628" y="1344" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0057" x="0" y="2016" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0058" x="1628" y="0" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+	<SubTexture name="Nene Idle0059" x="2442" y="2016" width="814" height="672" frameX="0" frameY="2" frameWidth="813" frameHeight="669"/>
+</TextureAtlas>
