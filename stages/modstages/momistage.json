@@ -1,0 +1,40 @@
+[
+  {
+    "parallax": 100,
+    "size": 100,
+    "position": "[0,60]",
+    "image": "bg-momi.png",
+    "name": "bg-momi.png"
+  },
+  {
+    "beat": 1,
+    "animation": "dustmove",
+    "xml": "<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="dust.png">
+	<!-- Created with Adobe Animate version 20.0.3.25487 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="dustmove0000" x="0" y="0" width="1962" height="446"/>
+	<SubTexture name="dustmove0001" x="1962" y="0" width="1962" height="445" frameX="0" frameY="-1" frameWidth="1962" frameHeight="446"/>
+	<SubTexture name="dustmove0002" x="0" y="446" width="1962" height="444" frameX="0" frameY="-2" frameWidth="1962" frameHeight="446"/>
+	<SubTexture name="dustmove0003" x="1962" y="446" width="1962" height="441" frameX="0" frameY="-5" frameWidth="1962" frameHeight="446"/>
+	<SubTexture name="dustmove0004" x="0" y="890" width="1962" height="433" frameX="0" frameY="-13" frameWidth="1962" frameHeight="446"/>
+</TextureAtlas>
+",
+    "parallax": 100,
+    "size": 100,
+    "position": "[-470,150]",
+    "image": "dust-momi.png",
+    "name": "dust-momi.png"
+  },
+  {
+    "dad position": "[-150,-130]",
+    "gf position": "[25,-105]",
+    "bf position": "[190,-135]",
+    "dad layer": 1,
+    "gf layer": 1,
+    "bf layer": 1,
+    "dad cam offset": "[0,0]",
+    "gf cam offset": "[0,0]",
+    "bf cam offset": "[0,0]"
+  }
+]
