@@ -7,6 +7,7 @@
     "name": "bg-momi.png"
   },
   {
+    "layer override": 15,
     "beat": 1,
     "animation": "dustmove",
     "xml": "dust-momi.xml",
