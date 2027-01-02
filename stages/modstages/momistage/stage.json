@@ -9,8 +9,7 @@
   {
     "beat": 1,
     "animation": "dustmove",
-    "xml": ""
-,
+    "xml": "dust-momi.xml"
     "parallax": 100,
     "size": 100,
     "position": "[-470,150]",
