@@ -1,0 +1,4 @@
+{37.8}: {Alt Idle Animation}: {dad}: {-alt}
+{57}: {Play Animation}: {grr}: {dad}
+{81}: {Play Animation}: {huh}: {dad}
+{85.725}: {Alt Idle Animation}: {dad}: {-ugh}
