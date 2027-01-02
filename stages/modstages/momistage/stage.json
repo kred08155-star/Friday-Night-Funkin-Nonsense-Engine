@@ -20,9 +20,9 @@
     "dad position": "[-150,-130]",
     "gf position": "[25,-105]",
     "bf position": "[190,-135]",
-    "dad layer": 7,
-    "gf layer": 6,
-    "bf layer": 7,
+    "dad layer": 12,
+    "gf layer": 10,
+    "bf layer": 11,
     "dad cam offset": "[0,0]",
     "gf cam offset": "[0,0]",
     "bf cam offset": "[0,0]"
