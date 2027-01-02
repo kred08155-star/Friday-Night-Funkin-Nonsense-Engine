@@ -12,7 +12,7 @@
     "xml": "dust-momi.xml",
     "parallax": 100,
     "size": 100,
-    "position": "[-470,150]",
+    "position": "[0,0]",
     "image": "dust-momi.png",
     "name": "dust-momi.png"
   },
