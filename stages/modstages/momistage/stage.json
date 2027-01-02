@@ -12,7 +12,7 @@
     "xml": "dust-momi.xml",
     "parallax": 100,
     "size": 100,
-    "position": "[0,0]",
+    "position": "[-410,150]",
     "image": "dust-momi.png",
     "name": "dust-momi.png"
   },
@@ -20,9 +20,9 @@
     "dad position": "[-150,-130]",
     "gf position": "[25,-105]",
     "bf position": "[190,-135]",
-    "dad layer": 12,
-    "gf layer": 10,
-    "bf layer": 11,
+    "dad layer": 4,
+    "gf layer": 3,
+    "bf layer": 4,
     "dad cam offset": "[0,0]",
     "gf cam offset": "[0,0]",
     "bf cam offset": "[0,0]"
